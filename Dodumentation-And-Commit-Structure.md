@@ -69,4 +69,28 @@ int compareDate(Date *date1, Date *date2){
 ```
 
 
+## Commit Structure
+
+### New Functions And Fixes
+New implemented functions preceded by the _+function name_ and a brief text with the description of the function.
+
+Example:
+
+`+compareDate - function that compares two dates and outputs 1 if the first argument date is after the seconde argument date`
+
+`+changeDateDay - function that changes the date of a given date object`
+
+Function hotfixes should also be preceded by _+function name_, description of the problem solved and solution
+
+Example: 
+
+`+changeDateDay - Function was changing the year instead of the day, switched code back to changing day`
+
+
+### Deleting Functions
+Function deletion should be preceded by _-function name_ and description if needed
+
+Example: 
+
+`-changeDateDay - Function was changing the year instead of the day, switched code back to changing day`
 
