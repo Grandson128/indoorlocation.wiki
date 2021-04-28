@@ -69,6 +69,7 @@ int compareDate(Date *date1, Date *date2){
 ```
 
 
+
 ## Commit Structure
 
 ### New Functions And Fixes
