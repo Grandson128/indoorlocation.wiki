@@ -1,3 +1,3 @@
 # Experiment 
 
-![Testing set up](https://media.discordapp.net/attachments/846849372821258310/849307388929507338/IMG_20210601_162347.jpg?width=890&height=660)
+![Testing set up](https://media.discordapp.net/attachments/846849372821258310/850158624311738408/2021-06-04_00-46.png?width=884&height=660)
