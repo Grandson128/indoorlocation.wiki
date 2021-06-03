@@ -13,5 +13,9 @@ Imported from Arduino IDE:
 * string
 * addons/RTDBHelper.h
 
+## Credentials for FireBase and Local Wifi
+
+
+
 
 
