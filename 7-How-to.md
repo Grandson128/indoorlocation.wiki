@@ -7,6 +7,7 @@ To test the code you'll need:
 * Android emulator 
 * Remote Data Base
 
+Run instructions:
 
 1. Configure Raspberry wireless LAN and let it on
 2. Upload the Arduinos with the code in arduino/indoor_location using the Arduino IDE
