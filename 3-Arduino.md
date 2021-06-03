@@ -74,6 +74,14 @@ Next, every 1 second:
 * *  Send current packet rssi and timestamp to db
 * End
 
+```C
+if (send_) {
+    sendToFirebase();
+    send_ = false;
+    delay(100);
+    wifi_promiscuous_enable(enable);
+  }
+```
 
 
 [More information about packet sniffing using esp8266 and our implementation](https://carvesystems.com/news/writing-a-simple-esp8266-based-sniffer/)
