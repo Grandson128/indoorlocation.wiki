@@ -28,5 +28,25 @@ Imported from Arduino IDE:
 #define myPASSWORD ""
 ```
 
+# Usage
+
+To use the Arduino as a beacon it's just necessary to upload the code in the arduino/indoor_location folder to the Arduino Wemos using the Arduino IDE.
+
+Right now the Arduino will be listening for incoming packets and calculate RSSI for the one coming from the Raspberry Pi. After calculating the RSSI a JSON like bellow will be sent to FireBase db.
+
+```JSON
+{
+  "beacon": {
+    "1": {      //beacon Identifier
+      "signal": {
+        "datetime": "2021-6-1 17-2-1",
+        "objectIdentifier": "d0:37:45:8b:33:bc",
+        "rssi": -81
+      }
+    }
+  }
+}
+```
+
 
 
