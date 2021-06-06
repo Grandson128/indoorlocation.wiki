@@ -6,14 +6,31 @@ We ran our systems during a 20 minute period without touching them in a room wit
 
 ## Set Up
 
-| Beacon1  |  Beacon2  | Beacon3 | RaspBerry |
-| ------------------- | ------------------- | ------------------- | ------------------- |
-|  Célula de conteúdo |  Célula de conteúdo |  Célula de conteúdo |  Célula de conteúdo |
-|  Célula de conteúdo |  Célula de conteúdo |  Célula de conteúdo |  Célula de conteúdo |
-|  Célula de conteúdo |  Célula de conteúdo |  Célula de conteúdo |  Célula de conteúdo |
-|  Célula de conteúdo |  Célula de conteúdo |  Célula de conteúdo |  Célula de conteúdo |
+
+![Positioning](https://media.discordapp.net/attachments/851160188554838046/851160631955816448/2021-06-06_19-07.png)
+
+![Positioning](https://media.discordapp.net/attachments/851160188554838046/851163603573669938/demoWikiOk.jpg?width=832&height=468)
+
+### Running Video Example (Values being updated on Firebase)
+
+[Video Here](https://drive.google.com/file/d/1Fn8bhCK7bllc0tJWB7GEeGmsO73PmSAG/view?usp=sharing)
+
+### Android App side example
+
+![](https://media.discordapp.net/attachments/851160188554838046/851160694691070002/demo_se2.png?width=693&height=468)
+
+## Results 
 
 
-![Testing set up](https://media.discordapp.net/attachments/846849372821258310/850158624311738408/2021-06-04_00-46.png?width=884&height=660)
+Beacon 1            |  Beacon 2 | Beacon 3
+:-------------------------:|:-------------------------:|:-------------------------:
+![Beacon 1](https://media.discordapp.net/attachments/851160188554838046/851160630907502692/b1.png)  |  ![Beacon2](https://media.discordapp.net/attachments/851160188554838046/851160632065392660/b2.png) | ![Beacon3](https://media.discordapp.net/attachments/851160188554838046/851160633516490782/b3.png?width=291&height=468)
 
-In cyan we can see our beacons and in purple our Raspberry
+
+
+
+
+
+
+
+
