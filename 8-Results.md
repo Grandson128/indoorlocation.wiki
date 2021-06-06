@@ -27,7 +27,7 @@ Beacon 1            |  Beacon 2 | Beacon 3
 ![Beacon 1](https://media.discordapp.net/attachments/851160188554838046/851160630907502692/b1.png)  |  ![Beacon2](https://media.discordapp.net/attachments/851160188554838046/851160632065392660/b2.png) | ![Beacon3](https://media.discordapp.net/attachments/851160188554838046/851160633516490782/b3.png?width=291&height=468)
 
 
-Wile all parts are stationary, we obtained a precision around +- 0.63 meters 
+While all parts are stationary, we obtained a precision around +- 0.63 meters 
 
 
 
